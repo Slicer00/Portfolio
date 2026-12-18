@@ -19,7 +19,7 @@ importers:
         version: 3.7.8
       '@astrojs/svelte':
         specifier: 7.2.5
-        version: 7.2.5(@types/node@26.6.12)(astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@2.80.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(svelte@5.61.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
+        version: 7.2.5(@types/node@26.6.12)(astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@2.80.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(svelte@5.61.1)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
       '@astrojs/tailwind':
         specifier: ^6.0.2
         version: 6.0.2(astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@2.80.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(tailwindcss@3.4.19(yaml@2.9.1))
@@ -43,7 +43,7 @@ importers:
         version: 1.2.103
       '@iconify/svelte':
         specifier: ^4.2.0
-        version: 4.2.0(svelte@5.61.0)
+        version: 4.2.0(svelte@5.61.1)
       '@swup/astro':
         specifier: ^1.8.0
         version: 1.8.0(@types/babel__core@7.20.5)
@@ -66,8 +66,8 @@ importers:
         specifier: ^0.19.1
         version: 0.19.1
       markdown-it:
-        specifier: ^14.3.3
-        version: 14.3.3
+        specifier: ^14.3.4
+        version: 14.3.4
       mdast-util-to-string:
         specifier: ^4.0.0
         version: 4.0.0
@@ -120,8 +120,8 @@ importers:
         specifier: ^0.64.0
         version: 0.64.0
       svelte:
-        specifier: ^5.61.0
-        version: 5.61.0
+        specifier: ^5.61.1
+        version: 5.61.1
       tailwindcss:
         specifier: ^3.4.19
         version: 3.4.19(yaml@2.9.1)
@@ -3617,8 +3617,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  linkify-it@5.0.2:
-    resolution: {integrity: sha512-ONTm2jCMAVZjgQa/Fy1kScXsuOoF5NPTsoFBdE1KVIZ2vAh/r9+Bqo+0jINCBYnavTPQZz38QzFTme79ENoN3Q==}
+  linkify-it@5.0.4:
+    resolution: {integrity: sha512-LQa75vMl41qm+x6IfNJ36KR9eQwd+aKPJXe7CD1o2OWJvcWdSgN82g6uIO9JA4Z0z6jn5OLe70tcWUP/5OaLlg==}
 
   loader-utils@3.3.1:
     resolution: {integrity: sha512-FMJTLMXfCLMLfJxcX9PFqX5qD88Z5MRGaZCVzfuqeZSPsyiBzs+pahDQjbIWz2QIzPZz0NX9Zy4FX3lmK6YHIg==}
@@ -3675,8 +3675,8 @@ packages:
     resolution: {integrity: sha512-g3FeP20LNwhALb/6Cz6Dd4F2ngze0jz7tbzrD2wAV+o9FeNHe4rL+yK2md0J/fiSf1sa1ADhXqi5+oVwOM/eGw==}
     engines: {node: '>=8'}
 
-  markdown-it@14.3.3:
-    resolution: {integrity: sha512-L//tDAkjTjJCU6pBUSBTgs3Kg4InVaZuUZog/b6V12UKhcDQ7S78877ibbCanRExwPuYP1CZD7Gd2dxSy1GXRg==}
+  markdown-it@14.3.4:
+    resolution: {integrity: sha512-vUEFS8bf/dNIJm63whqq0fMbyOBtNkzyaph7AGs3TD5Mv7NHxWNw6FnG7lpHozWUVlG4gHKnZSI9ldUPDaDPHw==}
     hasBin: true
 
   markdown-table@3.0.4:
@@ -4975,8 +4975,8 @@ packages:
       svelte: ^3.55 || ^4.0.0-next.0 || ^4.0 || ^5.0.0-next.0
       typescript: ^4.9.4 || ^5.0.0 || ^6.0.0
 
-  svelte@5.61.0:
-    resolution: {integrity: sha512-XRrFBqxmxrG3E/XYjxjq0fplc+fjIS//mR6+3jJqybxWoClOMQ+zmByv/j1nY5oLwLfTvZCzBjbMCDLq5wdNUA==}
+  svelte@5.61.1:
+    resolution: {integrity: sha512-2YU/U7NOZETqZwyug2CM/tGF361yMEq6XwRvs1pArKGUixpLTbPKUN8oFuDi26Vtzj0QDuullT3NEAuRW4j0FQ==}
     engines: {node: '>=18'}
 
   svgo@2.8.4:
@@ -5678,12 +5678,12 @@ snapshots:
       sitemap: 10.0.0
       zod: 4.6.7
 
-  '@astrojs/svelte@7.2.5(@types/node@26.6.12)(astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@2.80.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(svelte@5.61.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)':
+  '@astrojs/svelte@7.2.5(@types/node@26.6.12)(astro@5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@2.80.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1))(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(svelte@5.61.1)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 5.1.1(svelte@5.61.0)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))
+      '@sveltejs/vite-plugin-svelte': 5.1.1(svelte@5.61.1)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))
       astro: 5.18.2(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(rollup@2.80.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(typescript@5.9.3)(yaml@2.9.1)
-      svelte: 5.61.0
-      svelte2tsx: 0.7.61(svelte@5.61.0)(typescript@5.9.3)
+      svelte: 5.61.1
+      svelte2tsx: 0.7.61(svelte@5.61.1)(typescript@5.9.3)
       typescript: 5.9.3
       vite: 6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
@@ -6745,10 +6745,10 @@ snapshots:
     dependencies:
       '@iconify/types': 2.0.0
 
-  '@iconify/svelte@4.2.0(svelte@5.61.0)':
+  '@iconify/svelte@4.2.0(svelte@5.61.1)':
     dependencies:
       '@iconify/types': 2.0.0
-      svelte: 5.61.0
+      svelte: 5.61.1
 
   '@iconify/tools@5.0.14':
     dependencies:
@@ -7316,23 +7316,23 @@ snapshots:
     dependencies:
       acorn: 8.19.2
 
-  '@sveltejs/vite-plugin-svelte-inspector@4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.61.0)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1)))(svelte@5.61.0)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte-inspector@4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.61.1)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1)))(svelte@5.61.1)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 5.1.1(svelte@5.61.0)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))
+      '@sveltejs/vite-plugin-svelte': 5.1.1(svelte@5.61.1)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))
       debug: 4.4.3
-      svelte: 5.61.0
+      svelte: 5.61.1
       vite: 6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
-  '@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.61.0)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))':
+  '@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.61.1)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))':
     dependencies:
-      '@sveltejs/vite-plugin-svelte-inspector': 4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.61.0)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1)))(svelte@5.61.0)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))
+      '@sveltejs/vite-plugin-svelte-inspector': 4.0.1(@sveltejs/vite-plugin-svelte@5.1.1(svelte@5.61.1)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1)))(svelte@5.61.1)(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))
       debug: 4.4.3
       deepmerge: 4.3.1
       kleur: 4.1.5
       magic-string: 0.30.21
-      svelte: 5.61.0
+      svelte: 5.61.1
       vite: 6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1)
       vitefu: 1.1.3(vite@6.4.3(@types/node@26.6.12)(jiti@1.21.7)(lightningcss@1.33.0)(sass@1.80.4)(stylus@0.64.0)(terser@5.51.4)(yaml@2.9.1))
     transitivePeerDependencies:
@@ -9350,7 +9350,7 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  linkify-it@5.0.2:
+  linkify-it@5.0.4:
     dependencies:
       uc.micro: 2.1.0
 
@@ -9404,11 +9404,11 @@ snapshots:
     dependencies:
       semver: 6.3.2
 
-  markdown-it@14.3.3:
+  markdown-it@14.3.4:
     dependencies:
       argparse: 2.0.1
       entities: 4.5.0
-      linkify-it: 5.0.2
+      linkify-it: 5.0.4
       mdurl: 2.1.0
       punycode.js: 2.3.1
       uc.micro: 2.1.0
@@ -11154,14 +11154,14 @@ snapshots:
 
   supports-preserve-symlinks-flag@1.0.0: {}
 
-  svelte2tsx@0.7.61(svelte@5.61.0)(typescript@5.9.3):
+  svelte2tsx@0.7.61(svelte@5.61.1)(typescript@5.9.3):
     dependencies:
       dedent-js: 1.0.1
       scule: 1.3.0
-      svelte: 5.61.0
+      svelte: 5.61.1
       typescript: 5.9.3
 
-  svelte@5.61.0:
+  svelte@5.61.1:
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
